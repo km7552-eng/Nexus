@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b1c">
+
+    <title>NEXUS OS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- STARTUP SCREEN -->
+    <div id="startup-screen">
+        <div class="startup-content">
+            <div class="nexus-orb">
+                <div class="orb-inner"></div>
+            </div>
+
+            <h1>NEXUS OS</h1>
+            <p>Your Future Starts Here</p>
+
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+
+            <span class="loading-text">INITIALIZING SYSTEM...</span>
+        </div>
+    </div>
+
+
+    <!-- MAIN DESKTOP -->
+    <main id="desktop" class="hidden">
+
+        <!-- WALLPAPER -->
+        <div class="wallpaper"></div>
+
+
+        <!-- TOP COMMAND BAR -->
+        <header class="top-bar">
+
+            <div class="top-left">
+                <button id="start-button" class="top-button">
+                    <span>✦</span> NEXUS
+                </button>
+
+                <span class="system-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </span>
+            </div>
+
+            <div class="top-right">
+                <span id="top-date"></span>
+                <span id="top-clock">00:00</span>
+
+                <button id="notification-button" class="top-button"
+                    aria-label="Notifications">
+                    ♢
+                </button>
+
+                <button id="control-button" class="top-button"
+                    aria-label="Control center">
+                    ⚙
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- APP SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                <div class="mini-orb"></div>
+            </div>
+
+            <button class="app-shortcut" data-app="files"
+                title="File Manager">
+                📁
+            </button>
+
+            <button class="app-shortcut" data-app="editor"
+                title="Text Editor">
+                📝
+            </button>
+
+            <button class="app-shortcut" data-app="calculator"
+                title="Calculator">
+                🧮
+            </button>
+
+            <button class="app-shortcut" data-app="gallery"
+                title="Image Viewer">
+                🖼️
+            </button>
+
+            <button class="app-shortcut" data-app="media"
+                title="Media Player">
+                🎵
+            </button>
+
+            <button class="app-shortcut" data-app="browser"
+                title="Browser">
+                🌐
+            </button>
+
+            <button class="app-shortcut" data-app="settings"
+                title="Settings">
+                ⚙️
+            </button>
+
+        </aside>
+
+
+        <!-- DESKTOP CONTENT -->
+        <section class="desktop-content">
+
+            <div class="welcome-section">
+                <h1>Welcome to <span>NEXUS OS</span></h1>
+                <p>Your digital world. Your rules.</p>
+            </div>
+
+
+            <!-- DESKTOP WIDGETS -->
+            <div class="widget-area">
+
+                <!-- CLOCK WIDGET -->
+                <section class="widget clock-widget">
+                    <h3>LOCAL TIME</h3>
+                    <div id="widget-clock">00:00:00</div>
+                    <div id="widget-date">Loading date...</div>
+                </section>
+
+
+                <!-- WEATHER WIDGET -->
+                <section class="widget weather-widget">
+                    <h3>WEATHER</h3>
+                    <div class="weather-icon">☁️</div>
+                    <div class="weather-temperature">--°</div>
+                    <p>Weather unavailable</p>
+                </section>
+
+
+                <!-- SYSTEM WIDGET -->
+                <section class="widget system-widget">
+                    <h3>SYSTEM STATUS</h3>
+
+                    <div class="system-item">
+                        <span>Browser</span>
+                        <span id="browser-status">Online</span>
+                    </div>
+
+                    <div class="system-item">
+                        <span>Connection</span>
+                        <span id="connection-status">Checking...</span>
+                    </div>
+
+                    <div class="system-item">
+                        <span>Platform</span>
+                        <span id="platform-status">Browser</span>
+                    </div>
+                </section>
+
+
+                <!-- CALENDAR WIDGET -->
+                <section class="widget calendar-widget">
+                    <h3>CALENDAR</h3>
+                    <div id="calendar-date">Loading...</div>
+                </section>
+
+
+                <!-- MUSIC WIDGET -->
+                <section class="widget music-widget">
+                    <h3>MUSIC PLAYER</h3>
+                    <div class="music-icon">♫</div>
+                    <p>No music selected</p>
+
+                    <div class="music-controls">
+                        <button id="music-previous">⏮</button>
+                        <button id="music-play">▶</button>
+                        <button id="music-next">⏭</button>
+                    </div>
+                </section>
+
+            </div>
+
+
+            <!-- DESKTOP ICONS -->
+            <div class="desktop-icons">
+
+                <button class="desktop-icon" data-app="files">
+                    <span>📁</span>
+                    <p>My Files</p>
+                </button>
+
+                <button class="desktop-icon" data-app="editor">
+                    <span>📝</span>
+                    <p>Text Editor</p>
+                </button>
+
+                <button class="desktop-icon" data-app="calculator">
+                    <span>🧮</span>
+                    <p>Calculator</p>
+                </button>
+
+                <button class="desktop-icon" data-app="settings">
+                    <span>⚙️</span>
+                    <p>Settings</p>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- START MENU -->
+        <section id="start-menu" class="start-menu hidden">
+
+            <div class="start-menu-header">
+                <div class="mini-orb"></div>
+                <div>
+                    <h2>NEXUS LAUNCHER</h2>
+                    <p>Choose your next destination</p>
+                </div>
+            </div>
+
+            <input
+                type="search"
+                id="app-search"
+                placeholder="Search applications..."
+                aria-label="Search applications"
+            >
+
+            <div class="launcher-apps">
+
+                <button data-app="files">📁<span>Files</span></button>
+                <button data-app="editor">📝<span>Editor</span></button>
+                <button data-app="calculator">🧮<span>Calculator</span></button>
+                <button data-app="gallery">🖼️<span>Gallery</span></button>
+                <button data-app="media">🎵<span>Media</span></button>
+                <button data-app="browser">🌐<span>Browser</span></button>
+                <button data-app="settings">⚙️<span>Settings</span></button>
+
+            </div>
+
+            <div class="launcher-footer">
+                <button id="launcher-settings">Settings</button>
+                <button id="power-button">⏻ Power</button>
+            </div>
+
+        </section>
+
+
+        <!-- NOTIFICATION CENTER -->
+        <section id="notification-center" class="floating-panel hidden">
+            <h2>Notifications</h2>
+            <p>You're all caught up!</p>
+            <button class="close-panel">Close</button>
+        </section>
+
+
+        <!-- CONTROL CENTER -->
+        <section id="control-center" class="floating-panel hidden">
+            <h2>Control Center</h2>
+
+            <button id="sound-toggle">🔊 Sound: On</button>
+
+            <label for="volume-control">Volume</label>
+            <input
+                type="range"
+                id="volume-control"
+                min="0"
+                max="100"
+                value="50"
+            >
+
+            <button id="theme-toggle">Change Theme</button>
+            <button class="close-panel">Close</button>
+        </section>
+
+
+        <!-- APPLICATION WINDOWS -->
+        <section id="window-area">
+
+            <article class="app-window hidden" id="app-window">
+
+                <header class="window-header">
+                    <div class="window-title">
+                        <span id="window-icon">✦</span>
+                        <span id="window-name">Application</span>
+                    </div>
+
+                    <div class="window-controls">
+                        <button id="minimize-window"
+                            aria-label="Minimize">−</button>
+
+                        <button id="maximize-window"
+                            aria-label="Maximize">□</button>
+
+                        <button id="close-window"
+                            aria-label="Close">×</button>
+                    </div>
+                </header>
+
+                <div id="window-content" class="window-content">
+                    <h2>Welcome to NEXUS OS</h2>
+                    <p>Your application will appear here.</p>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- BOTTOM TASKBAR -->
+        <footer class="bottom-taskbar">
+
+            <div class="taskbar-left">
+                <button id="taskbar-start">✦</button>
+                <div id="running-apps"></div>
+            </div>
+
+            <div class="taskbar-right">
+                <span class="taskbar-status">● Online</span>
+                <span id="taskbar-clock">00:00</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
